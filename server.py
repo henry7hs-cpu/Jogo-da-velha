@@ -359,7 +359,7 @@ def send_apk(handler):
         return handler.send_error(404, "APK nao encontrado. Gere com gradlew assembleDebug.")
     handler.send_response(200)
     handler.send_header("Content-Type", "application/vnd.android.package-archive")
-    handler.send_header("Content-Disposition", 'attachment; filename="jogo-da-velha-1.1.apk"')
+    handler.send_header("Content-Disposition", 'attachment; filename="jogo-da-velha-1.2.apk"')
     handler.send_header("Content-Length", str(len(data)))
     handler.send_header("Cache-Control", "no-store")
     handler.end_headers()
@@ -1365,6 +1365,7 @@ INDEX_HTML = r"""<!doctype html>
       <div class="top-actions">
         <button class="icon-btn" id="chatBtn" type="button" aria-label="Abrir chat">💬<span class="chat-badge" id="chatBadge" hidden>0</span></button>
         <button class="icon-btn" id="copyLink" type="button" aria-label="Copiar link da partida">🔗</button>
+        <a class="icon-btn" href="/app.apk" download title="Baixar app Android (APK)" aria-label="Baixar app Android (APK)" style="text-decoration:none">📲</a>
       </div>
     </div>
 
